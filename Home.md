@@ -37,3 +37,12 @@ Tentative date: Weekend of the 22nd of October.  You can state your preferred da
 ## Things we would like to avoid doing
 
 Preferably we won't work on language changes or compiler hacking.  Why?  Because that's where most of the effort has gone in the past 10 years, but it was not the lack of quality compilers that killed SML --- it was the lack of quality libraries for performing "real world" tasks.  We should focus our attention on getting an eco-system of maintained, discoverable libraries first, and then figure out what else we would like to do longer-term.
+
+## How you can help
+
+* Got some useful SML code rotting away in some obscure corner of the internet?  You can drag it out, tidy it up and contribute it.
+* Implement wishlist features or help resurrect abandoned libraries.
+* Don't know SML very well?  No problem!  Writing FFI bindings for C libraries isn't hard, but it's kinda tedious and many hands make light work.
+* Write documentation, tutorials etc.
+* Publicity materials for SML.  Start an SML community website!  Design a front-end for the eventual package manager!
+* ... suggest something!
