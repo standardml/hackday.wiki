@@ -32,3 +32,7 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 ## Dates
 
 Tentative date: Weekend of the 22nd of October.  You can state your preferred dates using this handy online scheduling tool: [http://www.doodle.com/9dcy2qt6f6x4ybck](http://www.doodle.com/9dcy2qt6f6x4ybck).
+
+## Things we would like to avoid doing
+
+Preferably we won't work on language changes or compiler hacking.  Why?  Because that's where most of the effort has gone in the past 10 years, but it was not the lack of quality compilers that killed SML --- it was the lack of quality libraries for performing "real world" tasks.  We should focus our attention on getting an eco-system of maintained, discoverable libraries first, and then figure out what else we would like to do longer-term.
