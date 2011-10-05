@@ -13,3 +13,7 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * Smackage (an SML package system)
 * Interfaces to various crypto and hashing algorithms (e.g., libssl?)
 * Bringing OS-specific support up to date with the last 14 years worth of OS developments?
+* Atomic locks. Mutices, condvars, rwlocks, etc.
+* Installing signal handlers
+* Real threads (none of that fake CML nonsense)
+* OpenGL bindings
