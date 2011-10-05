@@ -23,6 +23,7 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * Libraries for fast data structures? e.g. 2D/3D matrices, queues, hashtables, etc.
 * Interfaces to various popular SQL (and NoSQL?) databases ([http://smlweb.sourceforge.net/smlsql/](http://smlweb.sourceforge.net/smlsql/)?)
 * MPI support (http://sourceforge.net/projects/sml-mpi/)
+* GNU Readline support
 
 ## Sources of Inspiration
 
