@@ -6,6 +6,7 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * Parser combinator library
 * AJAX/JSON/HTTP/modern web technologies interaction
   * Skeletal JSON parser: https://github.com/standardml/SML-JSON
+  * http://stilts.j4cbo.com/
 * Prettier networking
 * High performance Event-based IO for network services and the like (libevent bindings, maybe?)
 * Modern, idiomatic GUI library (preferably not yet another abortive GTK+ bindings)
