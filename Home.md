@@ -17,3 +17,4 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * Installing signal handlers
 * Real threads (none of that fake CML nonsense)
 * OpenGL bindings
+* Maybe porting SMLDoc from SML.NET to make it more readily available as a stand-alone tool.
