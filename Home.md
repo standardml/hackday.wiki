@@ -10,7 +10,7 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * Modern, idiomatic GUI library (preferably not yet another abortive GTK+ bindings)
 * Interfaces to various modern file formats (e.g., popular image formats, SVG, various audio and video formats, tar, gzip)
 * Parallel Map/Reduce (a la Hadoop?)
-* Smackage (an SML package system)
+* [[Smackage]] (an SML package system)
 * Interfaces to various crypto and hashing algorithms (e.g., libssl?)
 * Bringing OS-specific support up to date with the last 14 years worth of OS developments?
 * Atomic locks. Mutices, condvars, rwlocks, etc.
