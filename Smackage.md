@@ -7,3 +7,6 @@ There currently exists no standard way in which to package, discover and install
 * How does this interact with existing platform-specific packaging systems?
 * Are there SML-specific artifacts we could usefully expose (e.g. signatures?)
 * Naming hierarchy and signatures?
+  * Python style?
+  * Java style?
+  * --- something else?
