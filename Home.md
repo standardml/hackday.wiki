@@ -29,6 +29,8 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * MPI support (http://sourceforge.net/projects/sml-mpi/)
 * GNU Readline support (https://github.com/standardml/readline)
 
+We should possibly think about how we avoid namespace collisions and how we structure libraries such that they can be used with one another in a fairly seamless way.
+
 ## Sources of Inspiration
 
 * http://tom7misc.svn.sourceforge.net/viewvc/tom7misc/trunk/
