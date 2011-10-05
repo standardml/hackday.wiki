@@ -30,9 +30,13 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * http://www.hardcoreprocessing.com/Freeware/StandardMLCode.html
 * http://successor-ml.org/
 
-## Dates
+## Places and Times
 
 Tentative date: Weekend of the 22nd of October.  You can state your preferred dates using this handy online scheduling tool: [http://www.doodle.com/9dcy2qt6f6x4ybck](http://www.doodle.com/9dcy2qt6f6x4ybck).
+
+Current participants are primarily at [CMU](http://www.cmu.edu) or the [IT University of Copenhagen](http://www.itu.dk). There's no particular need to be in one place though.
+
+Most of this activity is centered around the IRC channel **#sml** on **FreeNode**.
 
 ## Things we would like to avoid doing
 
