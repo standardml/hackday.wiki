@@ -10,3 +10,4 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * Modern, idiomatic GUI library (preferably not yet another abortive GTK+ bindings)
 * Interfaces to various modern file formats (e.g., popular image formats, SVG, various audio and video formats)
 * Parallel Map/Reduce (a la Hadoop?)
+* Smackage (an SML package system)
