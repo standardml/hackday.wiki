@@ -19,5 +19,6 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * OpenGL bindings
 * Maybe porting SMLDoc from SML.NET to make it more readily available as a stand-alone tool.
 * Libraries for fast data structures? e.g. 2D/3D matrices, queues, hashtables, etc.
+* Interfaces to various popular SQL (and NoSQL?) databases ([http://smlweb.sourceforge.net/smlsql/](http://smlweb.sourceforge.net/smlsql/)?)
 
 Tentative date: Weekend of the 22nd of October.  You can state your preferred dates using this handy online scheduling tool: [http://www.doodle.com/9dcy2qt6f6x4ybck](http://www.doodle.com/9dcy2qt6f6x4ybck).
