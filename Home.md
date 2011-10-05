@@ -22,4 +22,12 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * Libraries for fast data structures? e.g. 2D/3D matrices, queues, hashtables, etc.
 * Interfaces to various popular SQL (and NoSQL?) databases ([http://smlweb.sourceforge.net/smlsql/](http://smlweb.sourceforge.net/smlsql/)?)
 
+## Sources of Inspiration
+
+* http://tom7misc.svn.sourceforge.net/viewvc/tom7misc/trunk/
+* http://www.hardcoreprocessing.com/Freeware/StandardMLCode.html
+* http://successor-ml.org/
+
+## Dates
+
 Tentative date: Weekend of the 22nd of October.  You can state your preferred dates using this handy online scheduling tool: [http://www.doodle.com/9dcy2qt6f6x4ybck](http://www.doodle.com/9dcy2qt6f6x4ybck).
