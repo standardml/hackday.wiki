@@ -10,10 +10,20 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
   * REST services consumer library
   * Websocket (http://dev.w3.org/html5/websockets/) client/server
     * http://socket.io
+  * API for parsing/unparsing/quoting URLs
+  * API for parsing/unparsing/quoting XML/HTML/SGML
 * Prettier networking
 * High performance Event-based IO for network services and the like (libevent bindings, maybe?)
 * Modern, idiomatic GUI library (preferably not yet another abortive GTK+ bindings)
-* Interfaces to various modern file formats (e.g., popular image formats, SVG, various audio and video formats, tar, gzip)
+* Interfaces to various modern file formats
+  * Make sure that they support a common interfaces (and a ""factory"" that chooses the right implementation)
+    * Bitmap Image Loader (SVG, PNG, GIF, JPEG)
+    * Bitmap Image Serialiser (PNG, GIF, JPEG)
+    * Audio Loader/Serialiser (WAV, MP3, AU)
+    * Stream Adapter (gzip, bz2, deflate, base64 (de/en)code, uu(en/de)code)
+    * Archive (zip, tar, jar)
+    * URL Opener (http, ftp, imap, pop, data)
+    * File opener (URL Opener, Stream Adapter, eg open /tmp/foo.zip/bla)
 * Parallel Map/Reduce (a la Hadoop?)
 * [[Smackage]] (an SML package system)
   * Semantic versioning library (http://semver.org/)
