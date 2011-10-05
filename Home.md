@@ -29,6 +29,8 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * http://tom7misc.svn.sourceforge.net/viewvc/tom7misc/trunk/
 * http://www.hardcoreprocessing.com/Freeware/StandardMLCode.html
 * http://successor-ml.org/
+* http://bangmoney.org/projects/sml/
+* http://reallylongword.org/sml/
 
 ## Places and Times
 
