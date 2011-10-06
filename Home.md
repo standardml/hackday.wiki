@@ -48,6 +48,7 @@ We should possibly think about how we avoid namespace collisions and how we stru
 * http://successor-ml.org/
 * http://bangmoney.org/projects/sml/
 * http://reallylongword.org/sml/
+* http://ocaml-batteries-team.github.com/batteries-included/hdoc/
 
 ## Places and Times
 
