@@ -2,8 +2,11 @@
 
 In the hopes of spurring on new development, we propose an SML hackday in the near future.  We can use this Wiki as a kind of wish-list for things we hope could be achieved during such a hack day:
 
+## Strings and Parsing
 * Regex library
 * Parser combinator library
+
+## Web
 * AJAX/JSON/HTTP/modern web technologies interaction
   * Skeletal JSON parser: https://github.com/standardml/SML-JSON
   * http://stilts.j4cbo.com/
@@ -12,9 +15,17 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
     * http://socket.io
   * API for parsing/unparsing/quoting URLs
   * API for parsing/unparsing/quoting XML/HTML/SGML
+
+## Networking
 * Prettier networking
 * High performance Event-based IO for network services and the like (libevent bindings, maybe?)
+
+## Graphics and GUI
 * Modern, idiomatic GUI library (preferably not yet another abortive GTK+ bindings)
+* OpenGL bindings
+* CUDA bindings
+
+## File formats and storage
 * Interfaces to various modern file formats
   * Make sure that they support a common interfaces (and a ""factory"" that chooses the right implementation)
     * Bitmap Image Loader (SVG, PNG, GIF, JPEG)
@@ -24,20 +35,26 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
     * Archive (zip, tar, jar)
     * URL Opener (http, ftp, imap, pop, data)
     * File opener (URL Opener, Stream Adapter, eg open /tmp/foo.zip/bla)
+* Interfaces to various popular SQL (and NoSQL?) databases ([http://smlweb.sourceforge.net/smlsql/](http://smlweb.sourceforge.net/smlsql/)?)
+* MPI support (http://sourceforge.net/projects/sml-mpi/)
+
+## Parallelism and Concurrency
 * Parallel Map/Reduce (a la Hadoop?)
+* Atomic locks. Mutices, condvars, rwlocks, etc.
+* Real threads (none of that fake CML nonsense)
+
+## OS
+* Bringing OS-specific support up to date with the last 14 years worth of OS developments?
+* Installing signal handlers
+* GNU Readline support (https://github.com/standardml/readline)
+
+## Utility
+
 * [[Smackage]] (an SML package system)
   * Semantic versioning library (http://semver.org/)
 * Interfaces to various crypto and hashing algorithms (e.g., libssl?)
-* Bringing OS-specific support up to date with the last 14 years worth of OS developments?
-* Atomic locks. Mutices, condvars, rwlocks, etc.
-* Installing signal handlers
-* Real threads (none of that fake CML nonsense)
-* OpenGL bindings
 * Maybe porting SMLDoc from SML.NET to make it more readily available as a stand-alone tool.
 * Libraries for fast data structures? e.g. 2D/3D matrices, queues, hashtables, etc.
-* Interfaces to various popular SQL (and NoSQL?) databases ([http://smlweb.sourceforge.net/smlsql/](http://smlweb.sourceforge.net/smlsql/)?)
-* MPI support (http://sourceforge.net/projects/sml-mpi/)
-* GNU Readline support (https://github.com/standardml/readline)
 
 We should possibly think about how we avoid namespace collisions and how we structure libraries such that they can be used with one another in a fairly seamless way.
 
