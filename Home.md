@@ -3,10 +3,12 @@
 In the hopes of spurring on new development, we propose an SML hackday in the near future.  We can use this Wiki as a kind of wish-list for things we hope could be achieved during such a hack day:
 
 ## Strings and Parsing
+
 * Regex library
 * Parser combinator library
 
 ## Web
+
 * AJAX/JSON/HTTP/modern web technologies interaction
   * Skeletal JSON parser: https://github.com/standardml/SML-JSON
   * http://stilts.j4cbo.com/
@@ -17,15 +19,18 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
   * API for parsing/unparsing/quoting XML/HTML/SGML
 
 ## Networking
+
 * Prettier networking
 * High performance Event-based IO for network services and the like (libevent bindings, maybe?)
 
 ## Graphics and GUI
+
 * Modern, idiomatic GUI library (preferably not yet another abortive GTK+ bindings)
 * OpenGL bindings
 * CUDA bindings
 
 ## File formats and storage
+
 * Interfaces to various modern file formats
   * Make sure that they support a common interfaces (and a ""factory"" that chooses the right implementation)
     * Bitmap Image Loader (SVG, PNG, GIF, JPEG)
@@ -36,14 +41,16 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
     * URL Opener (http, ftp, imap, pop, data)
     * File opener (URL Opener, Stream Adapter, eg open /tmp/foo.zip/bla)
 * Interfaces to various popular SQL (and NoSQL?) databases ([http://smlweb.sourceforge.net/smlsql/](http://smlweb.sourceforge.net/smlsql/)?)
-* MPI support (http://sourceforge.net/projects/sml-mpi/)
 
 ## Parallelism and Concurrency
+
 * Parallel Map/Reduce (a la Hadoop?)
 * Atomic locks. Mutices, condvars, rwlocks, etc.
 * Real threads (none of that fake CML nonsense)
+* MPI support (http://sourceforge.net/projects/sml-mpi/)
 
 ## OS
+
 * Bringing OS-specific support up to date with the last 14 years worth of OS developments?
 * Installing signal handlers
 * GNU Readline support (https://github.com/standardml/readline)
