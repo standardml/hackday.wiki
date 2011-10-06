@@ -75,6 +75,10 @@ We should possibly think about how we avoid namespace collisions and how we stru
 * http://bangmoney.org/projects/sml/
 * http://reallylongword.org/sml/
 * http://ocaml-batteries-team.github.com/batteries-included/hdoc/
+* http://mlton.org/Libraries (which includes many links, especially these)
+** http://mlton.org/MLtonLibraryProject
+** http://mlton.org/cgi-bin/viewsvn.cgi/mlton/trunk/lib/mlton/
+** https://github.com/seanmcl/sml-ext (now forked to the standardml project)
 
 ## Places and Times
 
