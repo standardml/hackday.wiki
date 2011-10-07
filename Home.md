@@ -1,6 +1,7 @@
 ## Places and Times
 
-Tentative date: Weekend of the 22nd of October.  You can state your preferred dates using this handy online scheduling tool: [http://www.doodle.com/9dcy2qt6f6x4ybck](http://www.doodle.com/9dcy2qt6f6x4ybck).
+Date: Saturday 22nd of October 2011
+Time: Appropriately timezone-shifted times TBD.
 
 Current participants are primarily at [CMU](http://www.cmu.edu) or the [IT University of Copenhagen](http://www.itu.dk). There's no particular need to be in one place though.
 
