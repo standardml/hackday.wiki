@@ -1,3 +1,7 @@
+# SML Hack Day Planning
+
+In the hopes of spurring on new development, we propose an SML hackday in the near future.  We can use this Wiki as a kind of wish-list for things we hope could be achieved during such a hack day.  Practical details follow.
+
 ## Places and Times
 
 ###Date: Saturday 22nd of October 2011
@@ -10,10 +14,6 @@ Most of this activity is centered around the IRC channel **#sml** on **FreeNode*
 ### Local Contacts
 * At ITU: Gian Perrone (gdpe at itu dot dk)
 * At CMU: Rob Simmons (rjsimmon at cs dot cmu dot edu)
-
-# SML Hack Day Planning
-
-In the hopes of spurring on new development, we propose an SML hackday in the near future.  We can use this Wiki as a kind of wish-list for things we hope could be achieved during such a hack day:
 
 ## Wish List
 
