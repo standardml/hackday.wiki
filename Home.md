@@ -49,6 +49,7 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 * Parallel Map/Reduce (a la Hadoop?)
 * Atomic locks. Mutices, condvars, rwlocks, etc.
 * Real threads (none of that fake CML nonsense)
+  * http://sss.cs.purdue.edu/projects/multiMLton/mML/Welcome.html
 * MPI support (http://sourceforge.net/projects/sml-mpi/)
 
 ### OS
