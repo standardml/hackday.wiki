@@ -78,6 +78,7 @@ Most of this activity is centered around the IRC channel **#sml** on **FreeNode*
 * Interfaces to various crypto and hashing algorithms (e.g., libssl?)
 * Maybe porting SMLDoc from SML.NET to make it more readily available as a stand-alone tool.
 * Libraries for fast data structures? e.g. 2D/3D matrices, queues, hashtables, etc.
+* ncurses
 
 We should possibly think about how we avoid namespace collisions and how we structure libraries such that they can be used with one another in a fairly seamless way.
 
