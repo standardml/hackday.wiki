@@ -8,7 +8,7 @@ Most of this activity is centered around the IRC channel **#sml** on **FreeNode*
 
 ### Local Contacts
 * At ITU: Gian Perrone (gdpe at itu dot dk)
-* At CMU: ...
+* At CMU: Rob Simmons (rjsimmon at cs dot cmu dot edu)
 
 # SML Hack Day Planning
 
