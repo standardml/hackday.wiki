@@ -32,6 +32,7 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
     * http://socket.io
   * API for parsing/unparsing/quoting URLs
   * API for parsing/unparsing/quoting XML/HTML/SGML
+* Man, http://www.smlserver.org/ seems great but Rob's tried installing it like four times and has never succeeded.
 
 ### Networking
 
