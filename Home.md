@@ -7,8 +7,8 @@ Current participants are primarily at [CMU](http://www.cmu.edu) or the [IT Unive
 Most of this activity is centered around the IRC channel **#sml** on **FreeNode**.
 
 ### Local Contacts
-At ITU: Gian Perrone <gdpe at itu dot dk>
-At CMU: ...
+* At ITU: Gian Perrone <gdpe at itu dot dk>
+* At CMU: ...
 
 # SML Hack Day Planning
 
