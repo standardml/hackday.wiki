@@ -1,3 +1,15 @@
+## Places and Times
+
+Tentative date: Weekend of the 22nd of October.  You can state your preferred dates using this handy online scheduling tool: [http://www.doodle.com/9dcy2qt6f6x4ybck](http://www.doodle.com/9dcy2qt6f6x4ybck).
+
+Current participants are primarily at [CMU](http://www.cmu.edu) or the [IT University of Copenhagen](http://www.itu.dk). There's no particular need to be in one place though.
+
+Most of this activity is centered around the IRC channel **#sml** on **FreeNode**.
+
+### Local Contacts
+At ITU: Gian Perrone <gdpe at itu dot dk>
+At CMU: ...
+
 # SML Hack Day Planning
 
 In the hopes of spurring on new development, we propose an SML hackday in the near future.  We can use this Wiki as a kind of wish-list for things we hope could be achieved during such a hack day:
@@ -83,13 +95,6 @@ We should possibly think about how we avoid namespace collisions and how we stru
   * https://github.com/seanmcl/sml-ext (now forked to the standardml project)
 * http://hcoop.net/~magnus/sml-libs/links.html
 
-## Places and Times
-
-Tentative date: Weekend of the 22nd of October.  You can state your preferred dates using this handy online scheduling tool: [http://www.doodle.com/9dcy2qt6f6x4ybck](http://www.doodle.com/9dcy2qt6f6x4ybck).
-
-Current participants are primarily at [CMU](http://www.cmu.edu) or the [IT University of Copenhagen](http://www.itu.dk). There's no particular need to be in one place though.
-
-Most of this activity is centered around the IRC channel **#sml** on **FreeNode**.
 
 ## Things we would like to avoid doing
 
