@@ -33,7 +33,7 @@ In the hopes of spurring on new development, we propose an SML hackday in the ne
 
 ### File formats and storage
 
-* Interfaces to various modern file formats
+* [[Interfaces to various modern file formats]]
   * Make sure that they support a common interfaces (and a ""factory"" that chooses the right implementation)
     * Bitmap Image Loader (SVG, PNG, GIF, JPEG)
     * Bitmap Image Serialiser (PNG, GIF, JPEG)
