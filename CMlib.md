@@ -1,5 +1,48 @@
 Karl Crary has worked on a NJ-lib replacement library that I (Rob Simmons) plan to hack on for hackday to where it can be released. 
 
+What's there now
+-----------------
+
+Typeclasses (as signatures, modular-typeclasses style):
+
+* `HASHABLE` (see: `HASH_KEY` in njlib)
+* `ORDERED` (see: `ORD_KEY` njlib)
+* `STREAMABLE`
+
+Algorithmic basics:
+
+* `SplayTree` and `RedBlackTree` - BST implementations
+* `UnionFind` (Union-find sets)
+* `JenkinsHash` and `MJHash` - incremental hash functions
+* `Mergesort`
+
+Basic structures:
+
+* `SET` (sets: implementations as lists, splay trees, and red-black trees)
+* `DICT` (dictionaries or maps: same as lists)
+* `Susp` (memoization; uses the implementation's suspensions if possible)
+* `Stream` (memoizing streams)
+* `Queue` and `IQueue` (functional and imperative queues)
+* `PSusp` and `PStream` (pollable streams)
+* `Coroutine` 
+
+Implementation-compatibility layer
+
+* `Weak` - weak pointers
+* `Cont` - continuations
+
+Niceties
+
+* `Pos` - position-in-file library
+* `Symbol` - internalized strings (or whatever) with constant-time comparison
+
+What should be added
+---------------------
+
+* `PRINTABLE` - for toString-enabled types? Is this needed for anything?
+* More MLton-specific implementations (possibly also)
+* Documentation, documentation, documentation - the problem with NJlib is documentation.
+
 210-lib compatibility
 =====================
 Another library project at CMU has been developed by the 15-150 and 15-210 course staffs. Karl's lib is called "CMlib", but I'll call it "Karl-lib" in this part of document in order to distinguish it from the merger I'd like to consider creating; I'll refer to the collected course-staff-generated code as "210-lib."
