@@ -34,7 +34,7 @@ Implementation-compatibility layer
 Niceties
 
 * `Pos` - position-in-file library
-* `Symbol` - internalized strings (or whatever) with constant-time comparison
+* `Symbol` - internalized strings (or whatever implements `HASHABLE`) with constant-time comparison
 
 What should be added
 ---------------------
