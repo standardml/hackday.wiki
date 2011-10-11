@@ -10,3 +10,28 @@ There currently exists no standard way in which to package, discover and install
   * Python style?
   * Java style?
   * --- something else?
+
+## What would this look like?
+
+Here's a very basic thought or two that doesn't manage to take advantage of SML in any way. If people have experience with other versioning systems, they should chime in. Assuming people used semantic versioning in the correct way as described by http://semver.org/ , it seems like it would incorporate into the repository for "awesometool" a file `awesometool.smackspec`, with the following contents.
+
+    require cmlib 1.0.2;
+    require utf8lib 2.1.5;
+
+If we then ran, as part of a makefile process, perhaps, or just independently.
+
+    $ smack awesometool.smackspec
+
+Smackage would then need to know how to seek out `cmlib` and `utf8lib`. If it currently had lying around (on a Mac)
+
+    /Users/Me/Library/Standardml/smackage/cmlib-1.1.3
+    /Users/Me/Library/Standardml/smackage/utf8lib-2.1.5
+
+Then it could just symlink `cmlib-1.1.3` to `cmlib-1.0.2`, since the later should be backwards compatible with the former, but would need to download either `utf8lib-2.1.5` (or, maybe, the more recent `utf8lib-2.4.9` and create a symlink) and then my sources.mlb file could include
+
+    $(SMACKAGE)/cmlib-1.0.2/cmlib.mlb
+    $(SMACKAGE)/utf8lib-2.1.5/sources.mlb
+
+(Assuming I'd updated the global mlb-path-map with the line `SMACKAGE /Users/Me/Standardml/smackage`, of course...)
+
+What are other options? How would this work for NJ (where I don't know how to do mlb-path-map types of things). What about having the `smack` command-line utility create `lib/cmlib` and `lib/utf8lib` symlinks in the project directory when run?
