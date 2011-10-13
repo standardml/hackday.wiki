@@ -12,6 +12,7 @@ Most of this activity is centered around the IRC channel **#sml** on **FreeNode*
 ### Local Contacts
 * At ITU: Gian Perrone (gdpe at itu dot dk)
 * At CMU: Rob Simmons (rjsimmon at cs dot cmu dot edu)
+* There is some excitement in the SF Bay Area; is there enough to set up a hack day base here?
 
 ## Wish List
 
