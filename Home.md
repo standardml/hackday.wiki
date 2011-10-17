@@ -110,6 +110,7 @@ Preferably we won't work on language changes or compiler hacking.  Why?  Because
 * Got some useful SML code rotting away in some obscure corner of the internet?  You can drag it out, tidy it up and contribute it.
 * Implement wishlist features or help resurrect abandoned libraries.
 * Don't know SML very well?  No problem!  Writing FFI bindings for C libraries doesn't require a particularly deep knowledge of SML, but it's kinda tedious and many hands make light work.
+* Also, porting libraries from ocaml is pretty straightforward. Haskell libraries require a bit more care, due to the lazy/strict divide, but are still fairly easy.
 * Write documentation, tutorials etc.
 * Publicity materials for SML.  Start an SML community website!  Design a front-end for the eventual package manager!
 * ... suggest something!
