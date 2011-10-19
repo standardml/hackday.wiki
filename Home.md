@@ -15,6 +15,15 @@ Most of this activity is centered around the IRC channel **#sml** on **FreeNode*
 * At Aarhus: Ian Zerny (zerny at cs dot au dot dk)
 * There is some excitement in the SF Bay Area; is there enough to set up a hack day base here?
 
+## Local Arrangements
+
+### At ITU
+
+Time: 12 noon Copenhagen time, Saturday 22nd October.
+Place: ITU PLS corridor (4D).
+
+Participants who are already at ITU can pretty much fend for themselves.  If you're thinking of joining us, we have a few spare desks in the atrium that should be available.  Internet access is available through Eduroam.  Let Gian know if you're thinking of coming along, 'cause you'll need help getting into the building.
+
 ## Wish List
 
 ### Strings and Parsing
