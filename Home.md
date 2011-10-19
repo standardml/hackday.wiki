@@ -10,8 +10,8 @@ Current participants are primarily at [CMU](http://www.cmu.edu), the [IT Univers
 
 Most of this activity is centered around the IRC channel **#sml** on **FreeNode**.
 ### Local Contacts
-* At ITU: Gian Perrone (gdpe at itu dot dk)
-* At CMU: Rob Simmons (rjsimmon at cs dot cmu dot edu)
+* At ITU: Gian Perrone (gdpe at itu dot dk - gianp on #sml)
+* At CMU: Rob Simmons (rjsimmon at cs dot cmu dot edu - rjsimmon on #sml)
 * At Aarhus: Ian Zerny (zerny at cs dot au dot dk)
 * There is some excitement in the SF Bay Area; is there enough to set up a hack day base here?
 
