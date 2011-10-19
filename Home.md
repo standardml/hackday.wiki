@@ -11,7 +11,9 @@ Current participants are primarily at [CMU](http://www.cmu.edu), the [IT Univers
 Most of this activity is centered around the IRC channel **#sml** on **FreeNode**.
 ### Local Contacts
 * At ITU: Gian Perrone (gdpe at itu dot dk - gianp on #sml)
+ * Coordinate with Gian if you're interested in doing file format/library binding sorts of things.
 * At CMU: Rob Simmons (rjsimmon at cs dot cmu dot edu - rjsimmon on #sml)
+ * Coordinate with Rob (or locally with Chris Martens) if you're interested in working on the core [[CMlib]] library that CMU Hack Day will be hacking on.
 * At Aarhus: Ian Zerny (zerny at cs dot au dot dk)
 * There is some excitement in the SF Bay Area; is there enough to set up a hack day base here?
 
@@ -96,19 +98,20 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
 
 We should possibly think about how we avoid namespace collisions and how we structure libraries such that they can be used with one another in a fairly seamless way.
 
-## Sources of Inspiration
+## Sources of Inspiration and/or code
 
-* http://tom7misc.svn.sourceforge.net/viewvc/tom7misc/trunk/
-* http://www.hardcoreprocessing.com/Freeware/StandardMLCode.html
-* http://successor-ml.org/
-* http://bangmoney.org/projects/sml/
-* http://reallylongword.org/sml/
-* http://ocaml-batteries-team.github.com/batteries-included/hdoc/
+* http://tom7misc.svn.sourceforge.net/viewvc/tom7misc/trunk/ - miscellaneous core library, basis extension, algorithms, and file format library snippets (GPL/LGPL)
+* http://www.hardcoreprocessing.com/Freeware/StandardMLCode.html - mini projects/libraries CompatibilityLayer, ErrorHandling, Arith, Geometry, Matrix, Collections, NumericRep, FunctionalIO, ParsingToolkit (LGPL) 
+* http://bangmoney.org/projects/sml/ - HTTP, URI, and Windows INI libraries (BSD)
+* http://reallylongword.org/sml/ - GetOpt and VectorPair structures
 * http://mlton.org/Libraries (which includes many links, especially these)
   * http://mlton.org/MLtonLibraryProject
   * http://mlton.org/cgi-bin/viewsvn.cgi/mlton/trunk/lib/mlton/
   * https://github.com/seanmcl/sml-ext (now forked to the standardml project)
-* http://hcoop.net/~magnus/sml-libs/links.html
+* http://hcoop.net/~magnus/sml-libs/links.html - links to other libraries and bindings
+* http://ocaml-batteries-team.github.com/batteries-included/hdoc/ - similar stuff in Ocaml
+* http://ocaml.janestreet.com/?q=node/13 - other similar stuff in Ocaml
+* http://successor-ml.org/ - language redesign effort
 
 
 ## Things we would like to avoid doing
