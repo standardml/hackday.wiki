@@ -65,6 +65,7 @@ Most of this activity is centered around the IRC channel **#sml** on **FreeNode*
 * Atomic locks. Mutices, condvars, rwlocks, etc.
 * Real threads (none of that fake CML nonsense)
   * http://sss.cs.purdue.edu/projects/multiMLton/mML/Welcome.html
+  * See also Manticore (http://manticore.cs.uchicago.edu/papers/ml07.pdf and other stuff)
 * MPI support (http://sourceforge.net/projects/sml-mpi/)
 
 ### OS
