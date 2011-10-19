@@ -43,6 +43,8 @@ What should be added
 * More MLton-specific implementations (possibly also)
 * Documentation, documentation, documentation - the problem with NJlib is documentation.
 
+CMLib is essentially an NJLib replacement; there's also the possibility of doing more basis library revision/replacemet. The MLton replacement basis is probably the best source for the latter, whereas tsuyoshi's extended basis might be the best inspiration/code source for the former (https://github.com/standardml/extended-basis).
+
 210-lib compatibility
 =====================
 Another library project at CMU has been developed by the 15-150 and 15-210 course staffs. Karl's lib is called "CMlib", but I'll call it "Karl-lib" in this part of document in order to distinguish it from the merger I'd like to consider creating; I'll refer to the collected course-staff-generated code as "210-lib."
