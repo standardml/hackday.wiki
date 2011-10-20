@@ -37,3 +37,7 @@ Then it could just symlink `cmlib-1.1.3` to `cmlib-1.0.2`, since the later shoul
 (Assuming I'd updated the global mlb-path-map with the line `SMACKAGE /Users/Me/Standardml/smackage`, of course...)
 
 What are other options? How would this work for NJ (where I don't know how to do mlb-path-map types of things). What about having the `smack` command-line utility create `lib/cmlib` and `lib/utf8lib` symlinks in the project directory when run?
+
+## Implementation
+
+I (Gian) think it's safe to release something really simple as version 0.0.1.  A basic curl wrapper that supports semantic versioning and very basic dependency resolution is a big improvement over what we currently have.  We could back it off Git initially, and look at issues like mirroring and other delivery methods once we have anybody actually using it.
