@@ -54,9 +54,9 @@ A first attempt at a package spec format (this syntax will probably change to so
     svn "...";
     hg "...";
     cvs "...";
-    doc-url: "..."; (either package relative or a URL).
-    bug-url: "..."; (a link to a bug reporting interface somewhere)
-    license: ...;
+    doc-url "..."; (either package relative or a URL).
+    bug-url "..."; (a link to a bug reporting interface somewhere)
+    license ...;
     require <package> <version>;
     platform <SML environment> <version>; (e.g. MLton 20100608, smlnj 110.46)
     build <package-relative-path-to-command>;
@@ -65,6 +65,6 @@ A first attempt at a package spec format (this syntax will probably change to so
     uninstall <package-relative-path-to-command>;
     doc <package-relative-path-to-command>;
 
-Are there other things we should include?
+Are there other things we should include?  Many of these values will probably be unused initially.  It's just a way of having some good-quality meta-data for packages from day one.  We can figure out better ways to use this data eventually.
 
 Presumably running 'smack' as root should install packages globally, whereas running as a normal user will install somewhere in the user's home directory?
