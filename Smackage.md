@@ -52,6 +52,7 @@ A first attempt at a package spec format:
     upstream-url: "..."; (a project/maintainer homepage if we're lucky)
     license: ...;
     require <package> <version>;
+    platform <SML environment> <version>; (e.g. MLton 20100608, smlnj 110.46)
     pre-install <package-relative-path-to-script>;
     post-install <package-relative-path-to-script>;
 
