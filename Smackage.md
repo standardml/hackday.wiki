@@ -41,3 +41,18 @@ What are other options? How would this work for NJ (where I don't know how to do
 ## Implementation
 
 I (Gian) think it's safe to release something really simple as version 0.0.1.  A basic curl wrapper that supports semantic versioning and very basic dependency resolution is a big improvement over what we currently have.  We could back it off Git initially, and look at issues like mirroring and other delivery methods once we have anybody actually using it.
+
+A first attempt at a package spec format:
+
+    provides <package> <version>;
+    description "...";
+    maintainer "...";
+    keywords: "..."; 
+    upstream-version: "..."; (probably a github address)
+    upstream-url: "..."; (a project/maintainer homepage if we're lucky)
+    license: ...;
+    require <package> <version>;
+    pre-install <package-relative-path-to-script>;
+    post-install <package-relative-path-to-script>;
+
+Are there other things we should include?
