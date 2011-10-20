@@ -50,6 +50,10 @@ A first attempt at a package spec format (this syntax will probably change to so
     keywords: "..."; 
     upstream-version: "..."; (probably a github address)
     upstream-url: "..."; (a project/maintainer homepage if we're lucky)
+    git "...";
+    svn "...";
+    hg "...";
+    cvs "...";
     doc-url: "..."; (either package relative or a URL).
     bug-url: "..."; (a link to a bug reporting interface somewhere)
     license: ...;
