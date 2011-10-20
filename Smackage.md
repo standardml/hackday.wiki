@@ -53,7 +53,11 @@ A first attempt at a package spec format:
     license: ...;
     require <package> <version>;
     platform <SML environment> <version>; (e.g. MLton 20100608, smlnj 110.46)
-    pre-install <package-relative-path-to-script>;
-    post-install <package-relative-path-to-script>;
+    build <package-relative-path-to-command>;
+    test <package-relative-path-to-command>;
+    install <package-relative-path-to-command>;
+    uninstall <package-relative-path-to-command>;
 
 Are there other things we should include?
+
+Presumably running 'smack' as root should install packages globally, whereas running as a normal user will install somewhere in the user's home directory?
