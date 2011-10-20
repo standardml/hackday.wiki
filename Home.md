@@ -26,6 +26,11 @@ Place: ITU PLS corridor (4D).
 
 Participants who are already at ITU can pretty much fend for themselves.  If you're thinking of joining us, we have a few spare desks in the atrium that should be available.  Internet access is available through Eduroam.  Let Gian know if you're thinking of coming along, 'cause you'll need help getting into the building.
 
+### At CMU/Pittsburgh
+
+Time: 10 AM Eastern Standard time, Saturday 22nd October.
+Place: Either GHC 8115 or GHC 9115.
+
 ## Wish List
 
 ### Strings and Parsing
