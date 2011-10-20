@@ -68,3 +68,5 @@ A first attempt at a package spec format (this syntax will probably change to so
 Are there other things we should include?  Many of these values will probably be unused initially.  It's just a way of having some good-quality meta-data for packages from day one.  We can figure out better ways to use this data eventually.
 
 Presumably running 'smack' as root should install packages globally, whereas running as a normal user will install somewhere in the user's home directory?
+
+ * *rjsimmon* - This seems plausible. Something I'd point out is that there's a "simplest possible" version of this that doesn't even understand that it's about standard ml - it's just about getting library code and can't be used for getting applications. This would take away "platform" "build" "test" "install" "uninstall" and maybe even "doc", and could be a simpler core ("stuffage," perhaps) upon which smackage could fork but which could be adapted to other uses.
