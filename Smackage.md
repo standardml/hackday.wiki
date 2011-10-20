@@ -50,6 +50,7 @@ A first attempt at a package spec format:
     keywords: "..."; 
     upstream-version: "..."; (probably a github address)
     upstream-url: "..."; (a project/maintainer homepage if we're lucky)
+    doc-url: "..."; (either package relative or a URL).
     license: ...;
     require <package> <version>;
     platform <SML environment> <version>; (e.g. MLton 20100608, smlnj 110.46)
@@ -57,6 +58,7 @@ A first attempt at a package spec format:
     test <package-relative-path-to-command>;
     install <package-relative-path-to-command>;
     uninstall <package-relative-path-to-command>;
+    docs <package-relative-path-to-command>;
 
 Are there other things we should include?
 
