@@ -1,5 +1,7 @@
 There currently exists no standard way in which to package, discover and install SML libraries.  We think this is worth fixing, as this might help SML libraries gain more traction, and help them to be maintained.
 
+If this is something that you might be interested in working on, talk to gianp, rjsimmon or sully on #sml on Freenode.
+
 ## Considerations:
 
 * Which platforms do we support?  SML/NJ and MLton?
