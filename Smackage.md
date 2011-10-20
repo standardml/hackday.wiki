@@ -42,7 +42,7 @@ What are other options? How would this work for NJ (where I don't know how to do
 
 I (Gian) think it's safe to release something really simple as version 0.0.1.  A basic curl wrapper that supports semantic versioning and very basic dependency resolution is a big improvement over what we currently have.  We could back it off Git initially, and look at issues like mirroring and other delivery methods once we have anybody actually using it.
 
-A first attempt at a package spec format:
+A first attempt at a package spec format (this syntax will probably change to something like YAML):
 
     provides <package> <version>;
     description "...";
@@ -51,6 +51,7 @@ A first attempt at a package spec format:
     upstream-version: "..."; (probably a github address)
     upstream-url: "..."; (a project/maintainer homepage if we're lucky)
     doc-url: "..."; (either package relative or a URL).
+    bug-url: "..."; (a link to a bug reporting interface somewhere)
     license: ...;
     require <package> <version>;
     platform <SML environment> <version>; (e.g. MLton 20100608, smlnj 110.46)
@@ -58,7 +59,7 @@ A first attempt at a package spec format:
     test <package-relative-path-to-command>;
     install <package-relative-path-to-command>;
     uninstall <package-relative-path-to-command>;
-    docs <package-relative-path-to-command>;
+    doc <package-relative-path-to-command>;
 
 Are there other things we should include?
 
