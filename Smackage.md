@@ -90,3 +90,40 @@ Presumably running 'smack' as root should install packages globally, whereas run
 
  * *rjsimmon* - This seems plausible. Something I'd point out is that there's a "simplest possible" version of this that doesn't even understand that it's about standard ml - it's just about getting library code and can't be used for getting applications. This would take away "platform" "build" "test" "install" "uninstall" and maybe even "doc", and could be a simpler core ("stuffage," perhaps) upon which smackage could fork but which could be adapted to other uses.
  * *gianp* - I agree in theory. I originally just had pre- and post-install hooks, but the idea to separate them out was to make it more compatible with things like deb packages.  "platform" is there to make it easy to distinguish between a (for example) GTK+ binding that only works with MLton, versus one that works for SML/NJ, or one that works for both.  It's to permit me to search for a library that works with my chosen development platform, so I think that's still needed in either case.  "doc" might be just running 'make doc' to generate a texinfo manual.  Or it might well do nothing in version 0.0.1 :)
+
+## A conversation about "current versions"
+
+ <rjsimmon> Also, there's a problem in that if we don't specify a *specific* version, how will the user's .mlb file know what path to use to look for the correctly-versioned thing?
+ <gianp> rjsimmon, Yep, I thought that would be fine.  I just implemented the semantic versioning spec, we don't need to use it all :)
+ <rjsimmon> oh, okay :-)
+ <gianp> rjsimmon, I was thinking we symlink .../libname/current to .../libname/1.5.1/
+ <rjsimmon> then you run into a haskell problem:
+ <gianp> Then you either include libname-1.5.1.{mlb,cm} or libname-current
+ <rjsimmon> what if I need package A and B, but A needs C version 1.0-1.5 and B needs C version 1.6-1.9
+ <rjsimmon> they both hardlink to "C/current"
+ <rjsimmon> but that can only be one thing.
+ <gianp> Hrm, you're right.
+ <rjsimmon> or "C-current", I guess, to follow your example
+ <gianp> So what about having smackage generate cm/mlb stanzas against concrete versions instead?
+ <rjsimmon> Possible. However, I want to see if we can *not* generate code as a simplicity measure.
+ <gianp> So when I build foo, it requires 1.0-1.5, so I just grab any version that satisfies that and return it.  If I just require >= 1.5, then I'll get whatever the latest installed version is right now.
+ <gianp> Well, it's not so much generating code as much as it is outputting lists of installed packages.
+ <gianp> but I agree in principle.
+ <rjsimmon> like, I became very enamored with the semantic versioning principle that you maintain interface compatibility within a major release
+ <gianp> Yes, agreed.
+ <rjsimmon> that means that the "signature" for 1.2.1 can be satisfied by any "structure" 2.0.0, and so I can just hard-refer to 1.2.1.
+ <rjsimmon> packages that depend on a "2.x.x" and a "1.x.x" release of the same package (transitively) will have to make sure that the two versions can never see each other, but CM (Library) and mlb (localinend) provide facilities for this, which is the thing I want to take advantage of
+ <gianp> Right
+ <rjsimmon> that's a real benefit of using Standard ML - we couldn't get away with that in c or haskell or java or  well, anything
+ <rjsimmon> At least I think
+ <gianp> So how about just symlinking lib/1.x.x -> 1.6.9 and lib/2.x.x -> 2.9.1
+ <gianp> and then you can just depend on some major version instead of "current".
+ <gianp> And then resolve any intra-application conflicts in the way you propose.
+ <rjsimmon> I like this direction. It's possible you might need a feature that is 1.7.4, so you wouldn't want 1.6.9 to satisfy that dependency
+ <gianp> Indeed not, so you would reference 1.7.4 directly, not 1.x.x'
+ <rjsimmon> and it always keeps "lib/v1" simlinked to the max "lib/1.X.Y" (for lexicographically maximum values of X and Y), so you can also just reference "v1" and make sure you're updated
+ <gianp> Down the road we could imagine that you could get smackage to suggest some most-generic solution to your version constraint set.
+ <gianp> But for the moment I don't think it would be too much work to just resolve any weird special cases manually
+ <rjsimmon> that, in turn, basically makes the damn thing the same as (or at least compatible with) MLton Library Project's "transparent per-library branching"
+ <rjsimmon> http://mlton.org/MLtonLibraryProject
+
