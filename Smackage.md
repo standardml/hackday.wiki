@@ -155,3 +155,174 @@ Should we try to support git as a first option/cut? Possibly subversion as well?
     From git://github.com/robsimmons/l10
      * tag               elton-0.0.1 -> FETCH_HEAD
 
+
+
+## Some thoughts on design
+
+
+    The following collects some more high-level thoughts on packaging for
+    Standard ML projects.
+    
+    The first part introduces some conceptual ideas for structuring such a
+    system. The main idea is for packages to be persistent resulting in a
+    stable and recoverable system. For example, when installing a new
+    package it should never fail. If a package has once had a satisfiable
+    set of dependencies that configuration should remain available
+    regardless of what other packages a user might have installed on there
+    system.
+    
+    The second part describes splitting the system in a library part and a
+    developer tool part.  The main idea is that tools and developers have
+    distinct needs. The library for the system should have a stable and
+    programmable API whereas the main management tool should provide
+    ease-of-use in the form of automation, interactive control, reasonable
+    defaults, etc.
+    
+    
+    * Registries
+    
+      A registry is a listing of SML packages.
+      Registries may provide several versions of the same package.
+    
+    
+    ** Online registries
+    
+       An online registry provides a source of downloadable packages. An
+       online package should be locally installed to enable use of the
+       particular package.
+    
+       Online registries could be provided by http, git, hg, darcs, svn,
+       etc.  For a version controlled source provider access to different
+       versions could be provided simply by using a tagging scheme.
+    
+    
+    ** Offline registries
+    
+       An offline registry provides read-only access to packages that can
+       be used for project compilation.  The offline registry is a
+       file-based organization of packages. Once a package is installed it
+       should never change (ie, other versions, such as updates, are
+       installed alongside and independently of existing packages).
+    
+       An offline package registry can be located anywhere on the
+       system. For convenience two special offline registries exist:
+    
+    
+    *** System global
+    
+        (/usr/local/lib/smackage/; /usr/lib/smackage/; ...)
+    
+        The system global registry is a special/privileged offline registry
+        such that installed packages can be viewed and shared by many users
+        of the same system.
+    
+    *** User local
+    
+        (~/.smackage/; ...)
+    
+        The user local registry is special/privileged offline registry such
+        that a user may, without root access, install and reuse packages
+        for many projects.
+    
+    
+    * Development directories
+    
+      A development directory is SMACKAGE enabled SML project directory.
+      It contains a special file (myproj.smack) which specifies the
+      project name, version, etc., and it contains a special directory
+      (_smackage) which holds all the packages needed to build the SML
+      project. For example:
+    
+       ./_smackage/foo -> /usr/lib/smackage/foo-v1.6.3
+       ./_smackage/bar
+       ./myproj.smack
+       ./myproj.cm
+       ./myproj.mlb
+       ./src/lots-of-files.sml
+    
+      The libraries could be an actual smackage package (such as bar) or
+      it could be a symlink to a specific package installed elsewhere on
+      the system (such as foo).
+    
+      
+    On top of the above abstractions it should be possible to support:
+    
+      - Semantic Versioning: at installation time the best package version
+        match is selected and recorded as part of the package installation.
+        Later, an upgrade can force an existing package to reinstall with
+        newer dependencies.
+    
+      - Rollback: any package update can be rolled back to the previous
+        installation since it will not actively remove previous version of
+        any package.
+      
+      - Restricted version constraints: in addition nothing prevents
+        packages from forcing use of a specific package version.
+    
+      - Local development: it is easy to change the package dependencies
+        on a "per project" basis and even to develop on existing libraries
+        at the same time. The directories inside _smackage are simply
+        updated to reflect the developers intentions without needing to
+        change anything in the system wide or user local setup.
+    
+      - Online package browser: it should be straightforward to create a
+        package browser by supplying it with registry links that could be
+        used to populate the browser with. This would mean decentralized
+        package locations which has its pros and cons.  The big win would
+        be that users could simply use github and a new releases would be
+        a tag in the repository.
+    
+    
+    Some problematic issues are:
+    
+      - Garbage collection: since packages are persistent we need support
+        for garbage collecting unneeded packages. This could be provided
+        for the global/local registries (based on having the most recent
+        version of a each package and then marking their dependency
+        graph.) One could add support for registering other roots so
+        development directories could be taken into account too.
+    
+      - Windows: the development directory structure assumes symlinks. We
+        could fix this on windows by adding support for a link file that
+        is specially parsed by the smackage system. However, these files
+        would appear a simple text files to the developer.
+    
+    
+    The system should be cleanly split in two parts. The first being a
+    library to support tool writing. The second part being a developer
+    tool for managing packages.
+    
+    * The software package library (smacklib)
+    
+      A stable API for managing packages and registries. This library is
+      for tooling and should not provide any command-line interface for
+      software developers. Also, this library is not a build
+      system. Issues related to compilation should be taken care of by
+      existing build systems and abstracted by this library.
+    
+      Implementation independent description of:
+      - libraries and/or executables
+      - dependencies and resolution (eg, via semantic versioning)
+      - language dependencies and features
+      - compiler / build system abstractions
+    
+      Should be independent of actual compilers, operating systems, and
+      package locations (ie, the environment must be completely abstract).
+    
+    
+    * The software package manager (smack)
+    
+      Creation, installation and removal of packages.
+    
+      This should provide an easy to use interface for software
+      developers, ala, cabal-install.
+    
+      Should be integrated with package registries and mirrors thereof
+      (online and offline).
+    
+    
+    * Requirements
+    
+      For maximal portability among SML implementations, the package
+      system should be written in Core SML + references with as few
+      dependencies as possible.
