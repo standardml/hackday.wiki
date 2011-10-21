@@ -230,11 +230,11 @@ Should we try to support git as a first option/cut? Possibly subversion as well?
       A development directory is SMACKAGE enabled SML project directory.
       It contains a special file (myproj.smack) which specifies the
       project name, version, etc., and it contains a special directory
-      (_smackage) which holds all the packages needed to build the SML
+      (.smackage) which holds all the packages needed to build the SML
       project. For example:
     
-       ./_smackage/foo -> /usr/lib/smackage/foo-v1.6.3
-       ./_smackage/bar
+       ./.smackage/foo -> /usr/lib/smackage/foo-v1.6.3
+       ./.smackage/bar
        ./myproj.smack
        ./myproj.cm
        ./myproj.mlb
