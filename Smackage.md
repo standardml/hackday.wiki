@@ -20,7 +20,7 @@ Here's a very basic thought or two that doesn't manage to take advantage of SML 
     require cmlib 1.0.2;
     require utf8lib 2.1.5;
 
-If we then ran, as part of a makefile process, perhaps, or just independently.
+If we then ran, as part of a makefile process, perhaps, or just independently, a command like this:
 
     $ smack awesometool.smackspec
 
@@ -29,14 +29,33 @@ Smackage would then need to know how to seek out `cmlib` and `utf8lib`. If it cu
     /Users/Me/Library/Standardml/smackage/cmlib-1.1.3
     /Users/Me/Library/Standardml/smackage/utf8lib-2.1.5
 
-Then it could just symlink `cmlib-1.1.3` to `cmlib-1.0.2`, since the later should be backwards compatible with the former, but would need to download either `utf8lib-2.1.5` (or, maybe, the more recent `utf8lib-2.4.9` and create a symlink) and then my sources.mlb file could include
+Then it could just symlink `cmlib-1.1.3` to `cmlib-1.0.2`, since the later should be backwards compatible with the former, but would need to download either `utf8lib-2.1.5` (or, maybe, the more recent `utf8lib-2.4.9` and create a symlink).
+
+That's all we do: put code into the right place and handle (transitive, versioned) dependencies, counting on the fact that people are using semantic versioning correctly (mainly, this means requiring that version 2.1.5 is required to be backward-compatible with 2.0.3, but 3.0.1 is not). Let's assume that both of these libraries provide the facility to be run with ML basis files and with CM files.
+
+### MLton/ML Basis
+
+There's a one time configuration where we update the global mlb-path-map file (it lives at `/usr/local/lib/mlton/mlb-path-map` on Rob's MacBook) with the line 
+
+    SMACKAGE /Users/Me/Standardml/smackage
+
+Then, our own `sources.mlb` file could include
 
     $(SMACKAGE)/cmlib-1.0.2/cmlib.mlb
     $(SMACKAGE)/utf8lib-2.1.5/sources.mlb
 
-(Assuming I'd updated the global mlb-path-map with the line `SMACKAGE /Users/Me/Standardml/smackage`, of course...)
+### Standard ML of New Jersey/CompilerManager
 
-What are other options? How would this work for NJ (where I don't know how to do mlb-path-map types of things). What about having the `smack` command-line utility create `lib/cmlib` and `lib/utf8lib` symlinks in the project directory when run?
+There's a one time configuration where we add to our local `~/.smlnj-pathconfig` file the single line
+
+    SMACKAGE /Users/Me/Standardml/smackage
+
+Then, our own `sources.mlb` file could include
+
+    $SMACKAGE/cmlib-1.0.2/cmlib.cm
+    $SMACKAGE/utf8lib-2.1.5/sources.mlb
+
+Three cheers for Sully, who figured out what an smlnj-pathconfig line was.
 
 ## Implementation
 
