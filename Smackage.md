@@ -127,5 +127,31 @@ Presumably running 'smack' as root should install packages globally, whereas run
     <rjsimmon> that, in turn, basically makes the damn thing the same as (or at least compatible with) MLton Library Project's "transparent per-library branching"
     <rjsimmon> http://mlton.org/MLtonLibraryProject
 
+## How do we get stuff from the internet?
 
+Should we try to support git as a first option/cut? Possibly subversion as well? Assuming we know that git://github.com/robsimmons/l10.git provides a package "elton", the following commands could probably be automated (I was using an existing package as a straw man; according to semantic versioning the tag would need to be named `v0.0.1`, not `elton-0.0.1`.)
+
+    $ git ls-remote git://github.com/robsimmons/l10.git
+    e3e2db6d1a6ba0c3c1a45fd64bf9aaaa62953897	HEAD
+    ebe7a4dffd3a3b6359d9764b2025fed8c503bddc	refs/heads/bug2
+    23a7a503d0796d9fc007ef3704a065c25f325bd7	refs/heads/bug2-fix
+    18355dbaacad819903abdb70d31eab390576ffce	refs/heads/bug2-workaround
+    3e1965bfa24ef2c3e51871bdd8b1cacd6fe1a3d0	refs/heads/bug3
+    efda5565d5a762de5ec6024750c914504d065a59	refs/heads/bug4
+    e3e2db6d1a6ba0c3c1a45fd64bf9aaaa62953897	refs/heads/master
+    6d53d37be90efcf27352e13c11b79d8f7af7cbaf	refs/tags/elton-0.0.1
+    $ mkdir elton
+    $ mkdir elton/0.0.1
+    $ cd elton/0.0.1/
+    $ git init
+    Initialized empty Git repository in /private/tmp/elton/0.0.1/.git/
+    $ git remote add origin git://github.com/robsimmons/l10.git
+    $ git pull origin tags/elton-0.0.1
+    remote: Counting objects: 1451, done.
+    remote: Compressing objects: 100% (1148/1148), done.
+    remote: Total 1451 (delta 468), reused 1244 (delta 270)
+    Receiving objects: 100% (1451/1451), 549.23 KiB | 998 KiB/s, done.
+    Resolving deltas: 100% (468/468), done.
+    From git://github.com/robsimmons/l10
+     * tag               elton-0.0.1 -> FETCH_HEAD
 
