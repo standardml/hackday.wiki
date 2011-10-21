@@ -50,7 +50,7 @@ There's a one time configuration where we add to our local `~/.smlnj-pathconfig`
 
     SMACKAGE /Users/Me/Standardml/smackage
 
-Then, our own `sources.mlb` file could include
+Then, our own `sources.cm` file could include
 
     $SMACKAGE/cmlib-1.0.2/cmlib.cm
     $SMACKAGE/utf8lib-2.1.5/sources.mlb
