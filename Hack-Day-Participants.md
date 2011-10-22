@@ -2,4 +2,4 @@ This is a place to record people taking part and the various things they are wor
 
 ## People
 
-* Gian Perrone - Working on Smackage + maybe other things as the day unfolds.
+* Gian Perrone (ITU) - Working on Smackage + maybe other things as the day unfolds.
