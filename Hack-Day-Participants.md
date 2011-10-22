@@ -5,7 +5,7 @@ This is a place to record people taking part and the various things they are wor
 * Gian Perrone (ITU) - Working on Smackage + maybe other things as the day unfolds.
 * Filip Sieczkowski (ITU) - Working on getting the parser combinators library to work + extending it.
 * Joakim Ahnfelt-Rønne - Working on Smackage (spec file parsing).
-* Ian Zerny (Aarhus) - Working on image format library
-* Mathias Rav (Aarhus) - Working on image format library
+* Ian Zerny (Aarhus) - Working on [Cairo bindings](https://github.com/standardml/cairo-sml) for MLton and SML/NJ
+* Mathias Rav (Aarhus) - Working on Cairo bindings for MLton and SML/NJ
 * Reynir Reynisson (Aarhus) - Working on SMLDoc and a library for parsing urls
 * Jacob H. C. Kragh (Aarhus) - Working on SMLDoc and a library for parsing urls
