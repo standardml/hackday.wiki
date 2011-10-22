@@ -1,5 +1,9 @@
 # SML Hack Day Planning
 
+## Hack Day is in progress!
+
+Happy hacking everyone.  We have a list of [[Hackday Participants]] where the tasks that people are working on are recorded.  Take a look and add yourself there.
+
 In the hopes of spurring on new development, we propose an SML hackday in the near future.  We can use this Wiki as a kind of wish-list for things we hope could be achieved during such a hack day.  Practical details follow.
 ## Places and Times
 
