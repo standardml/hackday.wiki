@@ -1,0 +1,5 @@
+This is a place to record people taking part and the various things they are working on during hack day.  If someone else is working on something that interests you, try getting in touch with them to coordinate activities!
+
+## People
+
+* Gian Perrone - Working on Smackage + maybe other things as the day unfolds.
