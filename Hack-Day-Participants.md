@@ -11,3 +11,4 @@ This is a place to record people taking part and the various things they are wor
 * Jacob H. C. Kragh (Aarhus) - Working on SMLDoc and a library for parsing urls
 * Robert J. Simmons (CMU) - Working on Smackage (version control mumble mumble)
 * Brock Organ (irc: bo09) - working on testing rpm packages for Fedora 15
+* Michael Sullivan (CMU) - Working on Smackage? Something?
