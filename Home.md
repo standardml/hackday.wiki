@@ -36,12 +36,15 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
 ### Strings and Parsing
 
 * Regex library
+  * SML/NJ library: http://www.smlnj.org/doc/smlnj-lib/Manual/regexp-lib-part.html
 * Parser combinator library
-
+  * SML/NJ library has parser combinators, see parser-comb.sml and parser-comb-sig.sml in Util
 ### Web
 
 * AJAX/JSON/HTTP/modern web technologies interaction
   * Skeletal JSON parser: https://github.com/standardml/SML-JSON
+  * SML/NJ library has JSON parser, see JSON directory
+  * SML/NJ library has HTML parser, see HTML directory (latest version with XHTML and HTML4 support not yet ported to MLton)
   * http://stilts.j4cbo.com/
   * REST services consumer library
   * Websocket (http://dev.w3.org/html5/websockets/) client/server
@@ -60,6 +63,7 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
 
 * Modern, idiomatic GUI library (preferably not yet another abortive GTK+ bindings)
 * OpenGL bindings
+  * see SML3d, http://sml3d.cs.uchicago.edu/
 * CUDA bindings
 
 ### File formats and storage
@@ -67,6 +71,7 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
 * [[Interfaces to various modern file formats]]
   * Make sure that they support a common interfaces (and a ""factory"" that chooses the right implementation)
     * Bitmap Image Loader (SVG, PNG, GIF, JPEG)
+      * SML3d has PNG loader
     * Bitmap Image Serialiser (PNG, GIF, JPEG)
     * Audio Loader/Serialiser (WAV, MP3, AU)
     * Stream Adapter (gzip, bz2, deflate, base64 (de/en)code, uu(en/de)code)
@@ -88,6 +93,7 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
 
 * Bringing OS-specific support up to date with the last 14 years worth of OS developments?
 * Installing signal handlers
+  * every SML implementation seems to have this, we just need a standard interface
 * GNU Readline support (https://github.com/standardml/readline)
 
 ### Utility
