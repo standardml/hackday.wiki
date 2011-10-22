@@ -5,3 +5,7 @@ This is a place to record people taking part and the various things they are wor
 * Gian Perrone (ITU) - Working on Smackage + maybe other things as the day unfolds.
 * Filip Sieczkowski (ITU) - Working on getting the parser combinators library to work + extending it.
 * Joakim Ahnfelt-Rønne - Working on Smackage.
+* Ian Zerny (Aarhus) - Working on image format library
+* Mathias Rav (Aarhus) - Working on image format library
+* Reynir Reynisson (Aarhus) - Working on SMLDoc
+* Jacob H. C. Kragh (Aarhus) - Working on SMLDoc
