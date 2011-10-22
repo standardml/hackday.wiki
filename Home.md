@@ -102,7 +102,7 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
 * [[Smackage]] (an SML package system)
   * Semantic versioning library (http://semver.org/)
 * Interfaces to various crypto and hashing algorithms (e.g., libssl?)
-* Maybe porting SMLDoc from SML.NET to make it more readily available as a stand-alone tool.
+* Packaging SMLDoc from SML# (http://www.pllab.riec.tohoku.ac.jp/smlsharp/?SMLDoc) to make it more readily available as a stand-alone tool.
 * Libraries for fast data structures? e.g. 2D/3D matrices, queues, hashtables, etc.
 * ncurses
 * Let's make the vim sml indent Not Suck Anymore
