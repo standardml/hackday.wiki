@@ -7,5 +7,5 @@ This is a place to record people taking part and the various things they are wor
 * Joakim Ahnfelt-Rønne - Working on Smackage (spec file parsing).
 * Ian Zerny (Aarhus) - Working on image format library
 * Mathias Rav (Aarhus) - Working on image format library
-* Reynir Reynisson (Aarhus) - Working on SMLDoc
-* Jacob H. C. Kragh (Aarhus) - Working on SMLDoc
+* Reynir Reynisson (Aarhus) - Working on SMLDoc and a library for parsing urls
+* Jacob H. C. Kragh (Aarhus) - Working on SMLDoc and a library for parsing urls
