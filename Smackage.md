@@ -356,3 +356,7 @@ And be assured that on any client system, v2.9 will point to the latest 2.9.x ve
 ## Package indexes
 
 We're taking the cheap-and-easy route for package indexes.  Given that we already know how to parse spec files, a package index is just a bunch of specs concatenated together with some kind of delimiter.  This will not scale infinitely, but it'll work for the kinds of scales we're talking about at this stage.
+
+# Hoogle-like search
+
+A [Hoogle](http://www.haskell.org/haskellwiki/Hoogle)-like search engine would be a killer feature; essentially, it allows you to search on an approximate type signature and find the functions that has matching type signatures. [Try this example search](http://haskell.org/hoogle/?hoogle=%5BMaybe+a%5D+-%3E+%5Ba%5D).
