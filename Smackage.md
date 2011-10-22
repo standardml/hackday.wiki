@@ -326,3 +326,29 @@ Should we try to support git as a first option/cut? Possibly subversion as well?
       For maximal portability among SML implementations, the package
       system should be written in Core SML + references with as few
       dependencies as possible.
+
+## How version symlinks work
+
+We want to have symlinks present for any version that is referenced in a 'require' directive.  By example:
+
+### End user
+
+An end user wants to install a library 'foolib'.  He just wants the latest version.  He runs 'smack install foolib', and gets the latest version '1.7.4'.  In his MLB/CM files, he can reference:
+
+    $(SMACKAGE)/foolib/v1
+
+v1 will always be symlinked to the latest 1.x.x version.
+
+### Library author 1
+
+The provider of foolib depends on barlib.  The spec file for foolib contains a require line:
+
+    require barlib 2.9.x;
+
+In the MLB/CM files for foolib, the author can now reference
+
+    $(SMACKAGE)/foolib/v2.9
+
+And be assured that on any client system, v2.9 will point to the latest 2.9.x version available on the client system.
+
+(Note: the above example would also work if the author required any 2.x.x version, as one could reference v2 as well)
