@@ -9,3 +9,4 @@ This is a place to record people taking part and the various things they are wor
 * Mathias Rav (Aarhus) - Working on Cairo bindings for MLton and SML/NJ
 * Reynir Reynisson (Aarhus) - Working on SMLDoc and a library for parsing urls
 * Jacob H. C. Kragh (Aarhus) - Working on SMLDoc and a library for parsing urls
+* Robert J. Simmons (CMU) - Working on Smackage (version control mumble mumble)
