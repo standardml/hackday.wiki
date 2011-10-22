@@ -352,3 +352,7 @@ In the MLB/CM files for foolib, the author can now reference
 And be assured that on any client system, v2.9 will point to the latest 2.9.x version available on the client system.
 
 (Note: the above example would also work if the author required any 2.x.x version, as one could reference v2 as well)
+
+## Package indexes
+
+We're taking the cheap-and-easy route for package indexes.  Given that we already know how to parse spec files, a package index is just a bunch of specs concatenated together with some kind of delimiter.  This will not scale infinitely, but it'll work for the kinds of scales we're talking about at this stage.
