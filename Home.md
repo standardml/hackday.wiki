@@ -22,7 +22,7 @@ Most of this activity is centered around the IRC channel **#sml** on **FreeNode*
 ### At ITU
 
 * Time: 12 noon Copenhagen time, Saturday 22nd October.
-* Place: ITU PLS corridor (4D).
+* Place: ITU PLS corridor (4C).
 
 Participants who are already at ITU can pretty much fend for themselves.  If you're thinking of joining us, we have a few spare desks in the atrium that should be available.  Internet access is available through Eduroam.  Let Gian know if you're thinking of coming along, 'cause you'll need help getting into the building.  You can SMS or call him if you need to access the building on 28 29 05 59.
 
