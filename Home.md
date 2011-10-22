@@ -39,6 +39,7 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
   * SML/NJ library: http://www.smlnj.org/doc/smlnj-lib/Manual/regexp-lib-part.html
 * Parser combinator library
   * SML/NJ library has parser combinators, see parser-comb.sml and parser-comb-sig.sml in Util
+
 ### Web
 
 * AJAX/JSON/HTTP/modern web technologies interaction
