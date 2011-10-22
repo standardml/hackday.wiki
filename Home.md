@@ -112,7 +112,9 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
 * ncurses
 * Let's make the vim sml indent Not Suck Anymore
 * Wrappers/implementations of math+statistics libraries
+
 ### Packaging
+
 * test RPMs of SML/NJ 110.73 for Fedora 15 x86_64 users
 
 We should possibly think about how we avoid namespace collisions and how we structure libraries such that they can be used with one another in a fairly seamless way.
