@@ -49,7 +49,7 @@ Participants who are already at ITU can pretty much fend for themselves.  If you
 
 * AJAX/JSON/HTTP/modern web technologies interaction
   * Skeletal JSON parser: https://github.com/standardml/SML-JSON
-  * SML/NJ library has JSON parser, see JSON directory
+  * SML/NJ library has JSON parser, see JSON directory - depends on ml-ulex for lexing, which seems a bit heavy handed
   * SML/NJ library has HTML parser, see HTML directory (latest version with XHTML and HTML4 support not yet ported to MLton)
   * http://stilts.j4cbo.com/
   * REST services consumer library
