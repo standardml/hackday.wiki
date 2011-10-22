@@ -4,3 +4,4 @@ This is a place to record people taking part and the various things they are wor
 
 * Gian Perrone (ITU) - Working on Smackage + maybe other things as the day unfolds.
 * Filip Sieczkowski (ITU) - Working on getting the parser combinators library to work + extending it.
+* Joakim Ahnfelt-Rønne - Working on Smackage.
