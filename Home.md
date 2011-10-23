@@ -1,8 +1,10 @@
 # SML Hack Day Planning
 
-## Hack Day is in progress!
+## Hack Day is over!
 
-Happy hacking everyone.  We have a list of [[Hack Day Participants]] where the tasks that people are working on are recorded.  Take a look and add yourself there.
+Thanks to everyone who took part.  We have a list of [[Hack Day Participants]].  Check back through the usual channels for more details of the next one.
+
+## Introduction
 
 In the hopes of spurring on new development, we propose an SML hackday in the near future.  We can use this Wiki as a kind of wish-list for things we hope could be achieved during such a hack day.  Practical details follow.
 ## Places and Times
@@ -28,7 +30,7 @@ Most of this activity is centered around the IRC channel **#sml** on **FreeNode*
 * Time: 12 noon Copenhagen time, Saturday 22nd October.
 * Place: ITU PLS corridor (4C).
 
-Participants who are already at ITU can pretty much fend for themselves.  If you're thinking of joining us, we have a few spare desks in the atrium that should be available.  Internet access is available through Eduroam.  Let Gian know if you're thinking of coming along, 'cause you'll need help getting into the building.  You can SMS or call him if you need to access the building on 28 29 05 59.
+Participants who are already at ITU can pretty much fend for themselves.  If you're thinking of joining us, we have a few spare desks in the atrium that should be available.  Internet access is available through Eduroam.  Let Gian know if you're thinking of coming along, 'cause you'll need help getting into the building. 
 
 ### At CMU/Pittsburgh
 
