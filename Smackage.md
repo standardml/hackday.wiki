@@ -1,3 +1,10 @@
+Smackage exists! See https://github.com/standardml/smackage! If you're a developer the beginning documentation for how to "smack up" your project can be found on the [Smackage wiki](https://github.com/standardml/smackage).
+
+This page will stick around with incomplete/foolish/wrong information for the sake of posterity.
+
+Archive
+=======
+
 There currently exists no standard way in which to package, discover and install SML libraries.  We think this is worth fixing, as this might help SML libraries gain more traction, and help them to be maintained.
 
 If this is something that you might be interested in working on, talk to gianp, rjsimmon or sully on #sml on Freenode.
