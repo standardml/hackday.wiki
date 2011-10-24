@@ -77,6 +77,7 @@
   * [GeSHi](http://qbnz.com/highlighter/)
   * [SyntaxHighlighter](http://alexgorbatchev.com/SyntaxHighlighter/manual/brushes/)
   * [gedit](http://projects.gnome.org/gedit/)
+  * [Pygments](http://pygments.org)
 
 ### Packaging
 
