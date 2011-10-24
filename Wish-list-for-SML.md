@@ -76,6 +76,7 @@
 * Standard ML highlighting for common source code highlighters
   * [GeSHi](http://qbnz.com/highlighter/)
   * [SyntaxHighlighter](http://alexgorbatchev.com/SyntaxHighlighter/manual/brushes/)
+  * [gedit](http://projects.gnome.org/gedit/)
 
 ### Packaging
 
