@@ -73,6 +73,9 @@
 * ncurses
 * Let's make the vim sml indent Not Suck Anymore
 * Wrappers/implementations of math+statistics libraries
+* Standard ML highlighting for common source code highlighters
+  * [GeSHi](http://qbnz.com/highlighter/)
+  * [SyntaxHighlighter](http://alexgorbatchev.com/SyntaxHighlighter/manual/brushes/)
 
 ### Packaging
 
