@@ -5,6 +5,7 @@
 * Parser combinator library
   * SML/NJ library has parser combinators, see parser-comb.sml and parser-comb-sig.sml in Util
   * Moscow ML also have parser combinators, see <https://github.com/kfl/mosml/tree/Rel-2.10/examples/parsercomb>
+* Unicode! (http://mlton.org/Unicode)
 
 ### Web
 
