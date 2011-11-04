@@ -72,6 +72,7 @@
 * Packaging SMLDoc from SML# (http://www.pllab.riec.tohoku.ac.jp/smlsharp/?SMLDoc) to make it more readily available as a stand-alone tool.
 * Libraries for fast data structures? e.g. 2D/3D matrices, queues, hashtables, etc.
 * ncurses
+  * Gian has done a little work towards this. If you feel like finishing it, talk to him.
 * Let's make the vim sml indent Not Suck Anymore
 * Wrappers/implementations of math+statistics libraries
 * Standard ML highlighting for common source code highlighters
