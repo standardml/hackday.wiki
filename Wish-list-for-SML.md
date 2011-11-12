@@ -80,6 +80,7 @@
   * [SyntaxHighlighter](http://alexgorbatchev.com/SyntaxHighlighter/manual/brushes/)
   * [gedit](http://projects.gnome.org/gedit/)
   * [Pygments](http://pygments.org)
+    * This exists (it's how GitHub highlights SML) [but it needs some work](https://bitbucket.org/robsimmons/pygments-main/issues?status=new&status=open)
 
 ### Packaging
 
