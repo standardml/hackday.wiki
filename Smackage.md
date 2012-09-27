@@ -1,4 +1,4 @@
-Smackage exists! See https://github.com/standardml/smackage! If you're a developer the beginning documentation for how to "smack up" your project can be found on the [Smackage wiki](https://github.com/standardml/smackage/wiki).
+Smackage exists! See https://github.com/standardml/smackage! If you're a developer the beginning documentation for how to adapt your project to Smackage can be found on the [Smackage wiki](https://github.com/standardml/smackage/wiki).
 
 This page will stick around with incomplete/foolish/wrong information for the sake of posterity.
 
