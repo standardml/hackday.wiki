@@ -28,6 +28,7 @@
 * High performance Event-based IO for network services and the like (libevent bindings, maybe?)
 * Libcurl? (http://curl.haxx.se/libcurl/c/)
    * In smackage as 'curlsml' (https://github.com/standardml/curlsml)
+* Thrift RPC http://en.wikipedia.org/wiki/Thrift_(protocol)
 
 ### Graphics and GUI
 
