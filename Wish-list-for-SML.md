@@ -18,7 +18,7 @@
   * REST services consumer library
   * Websocket (http://dev.w3.org/html5/websockets/) client/server
     * http://socket.io
-  * API for parsing/unparsing/quoting URLs
+  * API for parsing/unparsing/quoting URLs (There's a simple library, which should conform exactly to the RFC, at https://github.com/finrod/uri (requires parcom))
   * API for parsing/unparsing/quoting XML/HTML/SGML
 * Man, http://www.smlserver.org/ seems great but Rob's tried installing it like four times and has never succeeded.
 
