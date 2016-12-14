@@ -14,6 +14,7 @@
   * Skeletal JSON parser: https://github.com/standardml/SML-JSON
   * SML/NJ library has JSON parser, see JSON directory - depends on ml-ulex for lexing, which seems a bit heavy handed
   * SML/NJ library has HTML parser, see HTML directory (latest version with XHTML and HTML4 support not yet ported to MLton)
+  * Google's Gumbo HTML5 parser - https://github.com/kni/sml-gumbo-parser
   * http://stilts.j4cbo.com/
   * REST services consumer library
   * Websocket (http://dev.w3.org/html5/websockets/) client/server
@@ -26,8 +27,10 @@
 
 * Prettier networking
 * High performance Event-based IO for network services and the like (libevent bindings, maybe?)
+   * https://github.com/kni/sml-ev
 * Libcurl? (http://curl.haxx.se/libcurl/c/)
    * In smackage as 'curlsml' (https://github.com/standardml/curlsml)
+   * https://github.com/kni/sml-curl
 * Thrift RPC http://en.wikipedia.org/wiki/Thrift_(protocol)
 
 ### Graphics and GUI
